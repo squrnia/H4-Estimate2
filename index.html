@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H4 Estimate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>H4 Estimate</h2>
+
+        <ul>
+            <li class="active">Dashboard</li>
+            <li>ACP Calculator</li>
+            <li>Acrylic</li>
+            <li>PVC Foam</li>
+            <li>High Impact</li>
+            <li>Mirror Acrylic</li>
+            <li>Banner</li>
+            <li>Sticker</li>
+            <li>Hollow</li>
+            <li>Pipe</li>
+            <li>Quotation</li>
+            <li>Material Database</li>
+            <li>Settings</li>
+        </ul>
+    </div>
+
+    <div class="main">
+
+        <header>
+            <h1>Happy Four Resources Estimator</h1>
+            <p>Fast quotation system for daily production.</p>
+        </header>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Today's Quotations</h3>
+                <h2 id="todayQuote">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <h2 id="todayRevenue">RM0.00</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Profit</h3>
+                <h2 id="todayProfit">RM0.00</h2>
+            </div>
+
+        </div>
+
+        <section class="calculator">
+
+            <h2>ACP Calculator</h2>
+
+            <div class="form-grid">
+
+                <div>
+                    <label>Width (ft)</label>
+                    <input type="number" id="width" placeholder="Width">
+                </div>
+
+                <div>
+                    <label>Height (ft)</label>
+                    <input type="number" id="height" placeholder="Height">
+                </div>
+
+                <div>
+                    <label>Material Price (RM / Sheet)</label>
+                    <input type="number" id="sheetPrice" placeholder="180">
+                </div>
+
+                <div>
+                    <label>Sheet Size (sqft)</label>
+                    <input type="number" id="sheetSize" value="32">
+                </div>
+                                <div>
+                    <label>Labour (RM)</label>
+                    <input type="number" id="labour" value="0">
+                </div>
+
+                <div>
+                    <label>Transport (RM)</label>
+                    <input type="number" id="transport" value="0">
+                </div>
+
+                <div>
+                    <label>Profit (%)</label>
+                    <input type="number" id="profit" value="30">
+                </div>
+
+            </div>
+
+            <button onclick="calculateACP()">
+                Calculate
+            </button>
+
+            <div class="result">
+                <h3>Quotation Summary</h3>
+
+                <p>Area : <span id="area">0</span> sqft</p>
+                <p>Material Cost : RM <span id="materialCost">0.00</span></p>
+                <p>Total Cost : RM <span id="totalCost">0.00</span></p>
+                <p>Selling Price : RM <span id="sellingPrice">0.00</span></p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
